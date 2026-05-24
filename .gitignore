@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+.env
+
+# Tests / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ultralytics / training runs
+runs/
+wandb/
+
+# Model weights & exports (download separately — too large for git)
+**/weights/
+*.pt
+*.engine
+*.onnx
+*.mlpackage/
+*.mlmodel
+*.tflite
+*.pb
+
+# Training artifact dirs (keep yaml configs at repo root)
+yolo26s_b64_sgd-2/
+yolo26m_b128_a100_80g/
+final_drone_v2-2/
+final_drone_m_v1/
+seraphim_drone_v1-4/
+
+# Video / media (local footage only)
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.m4v
+
+# Pipeline outputs
+out_*.mp4
+out_*.avi
+out_*.txt
+out_*.csv
+tracks.txt
+tracks_*.txt
+bench_*.mp4
+bench_*.csv
+ego_*.csv
+motion_demo_*.csv
+vid_*.mp4
+vid_*.mov
+*_tracked*.mp4
+*_dvs*.mp4
+drone_footage*.mp4
+video_*.mov
+
+# Vendored upstream reference (not imported at runtime)
+.botsort_upstream/
+
+# Scratch / accidental files
+Untitled
